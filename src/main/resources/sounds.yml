@@ -1,0 +1,24 @@
+# Per-event sounds. Sound keys use Minecraft namespaced paths (lowercase, dotted).
+# Set enabled: false to disable all sounds, or remove/blank a key to disable that one.
+enabled: true
+sounds:
+  submit-success:
+    sound: "entity.experience_orb.pickup"
+    volume: 1.0
+    pitch: 1.0
+  approved:
+    sound: "entity.player.levelup"
+    volume: 1.0
+    pitch: 1.0
+  rejected:
+    sound: "entity.villager.no"
+    volume: 1.0
+    pitch: 1.0
+  expired:
+    sound: "block.note_block.bass"
+    volume: 1.0
+    pitch: 1.0
+  error:
+    sound: "entity.villager.no"
+    volume: 1.0
+    pitch: 0.8

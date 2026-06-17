@@ -1,0 +1,74 @@
+# ============================================================
+# AdventurePrefix configuration
+# Everything player-facing is configurable (no hardcoding).
+# ============================================================
+
+# Text engine: native (self-built, default) | minimessage (backup)
+engine: native
+
+gradient:
+  # Colour interpolation space: srgb (default)
+  color-space: srgb
+
+# Custom prefix length validation (visible characters only; colour/format markup is ignored)
+length:
+  min: 1
+  max: 12
+  # false: each visible character = 1 (default). true: CJK/fullwidth/emoji = 2, ASCII = 1
+  width-mode: false
+  profanity-filter: false
+  profanity-words: []
+
+edits:
+  # Additional changes allowed after the first set (0 = locked once set).
+  allowed: 0
+
+pricing:
+  # Discount applied when re-purchasing to change a consumed/expired prefix (0.5 = half price).
+  recustomize-discount: 0.5
+
+review:
+  # How often (minutes) to scan for expired entitlements.
+  scan-interval-minutes: 10
+  # Notify online admins when a player submits a custom prefix.
+  notify-admins-on-submit: true
+
+storage:
+  # yaml | sqlite | mysql
+  type: yaml
+  sqlite:
+    file: data.db
+  mysql:
+    host: localhost
+    port: 3306
+    database: adventureprefix
+    username: root
+    password: ""
+    pool-size: 10
+
+# Purchasable plans. id -> definition. type: personal|team, duration: ISO-8601 period.
+plans:
+  1:
+    type: personal
+    duration: P3M
+    size: 1
+    price: 100.0
+    edits: 0
+  2:
+    type: personal
+    duration: P1Y
+    size: 1
+    price: 300.0
+    edits: 0
+  3:
+    type: team
+    duration: P3M
+    size: 5
+    price: 400.0
+    edits: 0
+  4:
+    type: team
+    duration: P1Y
+    size: 5
+    price: 1000.0
+    edits: 0
