@@ -1,0 +1,19 @@
+name: AdventurePrefix
+version: '${version}'
+main: com.adventureprefix.AdventurePrefixPlugin
+api-version: '1.21'
+author: AdventurePrefix
+description: Custom prefix plugin with hex/&/RGB/gradient text engine, PAPI support, and paid time-limited custom prefixes.
+softdepend: [PlaceholderAPI]
+commands:
+  aprefix:
+    description: AdventurePrefix main command
+    usage: /aprefix help
+    aliases: [apre, ap]
+permissions:
+  adventureprefix.use:
+    description: Use basic AdventurePrefix commands
+    default: true
+  adventureprefix.admin:
+    description: Administrate AdventurePrefix
+    default: op

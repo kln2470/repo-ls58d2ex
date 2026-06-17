@@ -1,0 +1,11 @@
+# Permission-based group prefixes. Highest weight wins when a player matches multiple.
+# format supports: &codes, &#RRGGBB, #RRGGBB, &{r,g,b}, <gradient:#A:#B>...</gradient>, and PAPI placeholders.
+prefixes:
+  vip:
+    weight: 10
+    permission: adventureprefix.group.vip
+    format: "<gradient:#FFD700:#FFA500>[VIP]</gradient>&r"
+  mvp:
+    weight: 20
+    permission: adventureprefix.group.mvp
+    format: "&#FF55FF[MVP]&l ✦&r"
